@@ -52,7 +52,7 @@ def main():
               for ast in asteroids:
                 if shot.collides_with(ast):
                     log_event("asteroid_shot")
-                    ast.kill()
+                    ast.split()
                     shot.kill()
 
           pygame.display.flip()
